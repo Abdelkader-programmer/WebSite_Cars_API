@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- title -->
+    <title>Cars API</title>
+    <!-- link css -->
+    <link rel="stylesheet" href="./style.css">
+    <!-- link style font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="./all.min.css">
+    <!-- Tailwind -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- link icon -->
+    <link rel="icon" href="./imgs/title.webp">
+</head>
+<body>
+    <header class="w-full fixed top-0 z-20">
+        <nav>
+            <div class="w-full bg-blue-700 p-3 grid lg:grid-cols-2 md:grid-cols-2 sm:grid-cols-1">
+                <div class="select-none flex justify-between">
+                    <div class="flex items-center gap-4">
+                        <img src="./imgs/title.webp" alt="logo" class="w-12 h-12">
+                        <h1 class="text-3xl font text-white font-semibold">Cars API</h1>
+                    </div>
+                    <div>
+                        <button id="toggle" class="text-center p-2 text-3xl rounded-lg border-2 border-white text-white showToggle"><i id="icon" class="fa-solid fa-bars">.</i></button>
+                    </div>
+                </div>
+                <div class="show-slide" id="showSlide">
+                    <ul class="flex gap-28 link-slid">
+                        <li class="mt-2"><a href="#main" class="font text-white text-2xl duration-100 font-semibold p-1 hover:border-b-2 hover:border-white">Main</a></li>
+                        <li class="mt-2"><a href="#docs" class="font text-white text-2xl duration-100 font-semibold p-1 hover:border-b-2 hover:border-white">Docs</a></li>
+                        <li class="mt-2"><a href="https://github.com/Abdelkader-programmer/CarsAPI.git" target="_blank" rel="noopener" class="font text-white text-2xl duration-100 font-semibold p-1 hover:border-b-2 hover:border-white">GitHub <i class="fa-brands fa-github"></i></a></li>
+                        <li class="mt-2"><a href="#example" class="font text-white text-2xl duration-100 font-semibold p-1 hover:border-b-2 hover:border-white">Example</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- main -->
+    <section class="mt-28" id="main">
+        <div class="w-full grid lg:grid-cols-2 md:grid-cols-2 sm:grid-cols-1 p-2 gap-2">
+            <div class="w-full flex flex-col justify-center">
+                <h1 class="text-4xl text-blue-700 font text-center font-bold">API Cars <i class="fa-solid fa-car"></i></h1>
+                <div class="w-[70%] m-auto mt-5 phoneWidth">
+                    <p class="text-2xl font font-semibold">The Cars API provides basic car information such as brand, model, year, and price for use in web applications.</p>
+                </div>
+                <div class="w-[70%] m-auto p-2 phoneWidth">
+                    <ul class="text-1xl font-semibold">
+                        <li class="mt-4 list-dote font" >Offers a collection of cars from various manufacturers</li>
+                        <li class="mt-4 list-dote font" >Displays essential vehicle information clearly</li>
+                        <li class="mt-4 list-dote font" >Supports building automotive web projects</li>
+                        <li class="mt-4 list-dote font" >Simple and developer-friendly structure</li>
+                        <li class="mt-4 list-dote font" >Works well with modern front-end applications</li>
+                    </ul>
+                </div>
+                <div class="w-[70%] m-auto grid lg:grid-cols-2 md:grid-cols-2 sm:grid-cols-1">
+                    <a href="./Docs.html" target="_blank">
+                        <div class="w-[90%] mt-7 textPhone text-center p-4 text-2xl text-blue-700 font-bold font border-4 border-blue-700 rounded-xl hover:border-black hover:text-white hover:bg-blue-700 duration-300 active:translate-y-2">
+                        <p>Start Data <i class="fa-solid fa-database"></i></p>
+                        </div>
+                    </a>
+                    <a href="#example">
+                        <div class="w-[90%] mt-7 textPhone text-center p-4 bg-blue-700 text-white border-black rounded-xl text-2xl font-bold font border-4 hover:bg-white hover:text-blue-700 hover:border-4 hover:border-blue-700 duration-300 active:translate-y-2">
+                        <p>Show Example <i class="fa-regular fa-eye"></i></p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+            <div class="w-full">
+                <img src="./imgs/logo.webp" alt="logo" class="w-[60%] m-auto phoneWidth animate">
+            </div>
+        </div>
+    </section>
+
+    <!-- Docs -->
+    <section class="mt-36" id="docs">
+        <div class="w-[70%] phoneWidth m-auto grid lg:grid-cols-2 md:grid-cols-2 sm:grid-cols-1">
+            <div class="w-full">
+                <img src="./imgs/docs.jpg" alt="docs" class="w-[80%] m-auto phoneWidth animate">
+            </div>
+            <div class="w-full">
+                <img src="./imgs/cars.webp" alt="car" class="m-auto w-36 h-36 mt-[60px]">
+                <a href="./Docs.html" target="_blank" title="Docs">
+                    <div class="w-[90%] m-auto p-4 flex justify-center gap-5 text-blue-700 items-center border-4 border-blue-700 rounded-xl hover:bg-blue-700 hover:text-white hover:border-black duration-300 active:translate-y-2">
+                        <p class="text-3xl font font-bold">To Docs</p>
+                        <img src="./imgs/rocket.webp" alt="rocket" class="w-20 h-20">
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="mt-32" id="example">
+            <div>
+                <div class="w-[50%] m-auto phoneWidth">
+                    <div class="w-full bg-blue-700 rounded-tr-xl rounded-tl-xl p-2 flex justify-between items-center">
+                        <div class="flex gap-3">
+                            <div class="w-8 h-8 rounded-full bg-red-600"></div>
+                            <div class="w-8 h-8 rounded-full bg-yellow-300"></div>
+                            <div class="w-8 h-8 rounded-full bg-green-500"></div>
+                        </div>
+                        <p class="text-2xl font font-semibold text-white">Example</p>
+                    </div>
+                    <div class="w-full bg-black p-5">
+                        <p class="text-right text-yellow-300">JavaScript</p>
+                    </div>
+                    <div class="w-full bg-black p-5 rounded-br-xl rounded-bl-xl text-white overflow-y-auto">
+<pre>
+var request = new XMLHttpRequest();
+
+request.open('get' , 'https://dummyjson.com/products/category/laptops');
+
+request.send()
+
+request.addEventListener("readystatechange" , function(){
+    if(this.readyState == 4 && this.status == 200){
+        var requestData = JSON.parse(this.response);
+
+        var allLaptops = requestData.products;
+        disPlayLaptops(allLaptops)
+    }
+});
+
+function disPlayLaptops(laptopArray){
+    var container = '';
+
+    for(var i = 0 ; i < laptopArray.length ; i++){
+        container += `
+            card Code
+        `
+    }
+    yourPlace.innerHTML = container
+}
+</pre>
+                    </div>
+                </div>
+            </div>
+    </section>
+
+    <hr class="w-[90%] mt-36 m-auto border-2 border-blue-700">
+
+    <footer class="mt-32">
+        <div class="w-full p-5 bg-blue-700 grid lg:grid-cols-2 md:grid-cols-2 sm:grid-cols-1">
+            <div class="w-[90%] m-auto text-center mt-5">
+                <h1 class="text-4xl text-white font font-bold"><i class="fa-solid fa-user"></i> Owner</h1>
+                <h1 class="text-4xl text-white font font-bold mt-5 textOwner">Abdelkader Mahmoud</h1>
+                <i class="fa-solid fa-laptop mt-5 text-white w-16 h-16"></i>
+                <hr class="w-full text-white">
+                <div class="mt-5 flex gap-5 justify-center">
+                    <a href="https://www.facebook.com/share/16fv1Xr1uu/" rel="noopener"  target="_blank" title="Facebook"><i class="fa-brands fa-facebook-f w-7 h-7 p-2 text-blue-700 bg-white rounded-full hover:-translate-y-1 duration-200"></i></a>
+                    <a href="https://github.com/Abdelkader-programmer" rel="noopener" target="_blank" title="Github"><i class="fa-brands fa-github w-12 h-12 text-white rounded-full hover:-translate-y-1 duration-200"></i></a>
+                    <a href="https://www.linkedin.com/in/abdelkader-mahmoud/" rel="noopener" target="_blank" title="Linkedin"><i class="fa-brands fa-linkedin-in w-7 h-7 p-2 text-blue-700 bg-white rounded-xl hover:-translate-y-1 duration-200"></i></a>
+                    <a href="https://www.tiktok.com/@abdelkader6551?is_from_webapp=1&sender_device=pc" rel="noopener" target="_blank" title="Tiktok"><i class="fa-brands fa-tiktok w-7 h-7 p-2 text-blue-700 bg-white rounded-xl hover:-translate-y-1 duration-200"></i></a>
+                </div>
+            </div>
+            <div class="w-[90%] m-auto mt-5">
+                <img src="./imgs/myLogo.webp" alt="myLogo" class="w-[40%] m-auto phoneWidth rounded-full border-4 border-white">
+            </div>
+        </div>
+        <div class="bg-blue-900 p-1 text-center">
+            <h1 class="text-4xl text-white font text-center font-bold mt-2">API Cars <i class="fa-solid fa-car"></i></h1>
+        </div>
+        <div class="w-full text-center">
+            <p class="text-black">Abdelkader Elshehawy@2026</p>
+        </div>
+    </footer>
+
+    <!-- link js -->
+    <script src="./all.min.js"></script>
+    <!-- link js -->
+    <script src="./main.js"></script>
+</body>
+</html>
